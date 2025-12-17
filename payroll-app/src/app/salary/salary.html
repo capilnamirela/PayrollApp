@@ -1,0 +1,62 @@
+<h1 class="title-format">Salary Data</h1>
+
+<div class="mat-z8 card">
+
+  <div>
+    <button class="button-format-home" [routerLink]="['/payrollApp']">🡸 Home</button>
+    <button class="button-format-add" (click)="openDialog()"> Add Salary  </button>
+  </div>
+
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+    <ng-container matColumnDef="EmployeeId">
+      <th mat-header-cell *matHeaderCellDef>EmployeeId </th>
+      <td mat-cell *matCellDef="let salary"> {{salary.employeeId}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="BaseSalary">
+      <th mat-header-cell *matHeaderCellDef> BaseSalary </th>
+      <td mat-cell *matCellDef="let salary"> {{salary.baseSalary}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="OtherBenefits">
+      <th mat-header-cell *matHeaderCellDef> OtherBenefits </th>
+      <td mat-cell *matCellDef="let salary"> {{salary.otherBenefits}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="MealVouchers">
+      <th mat-header-cell *matHeaderCellDef> MealVouchers </th>
+      <td mat-cell *matCellDef="let salary"> {{salary.mealVouchers}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="ValidFrom">
+      <th mat-header-cell *matHeaderCellDef> ValidFrom </th>
+      <td mat-cell *matCellDef="let salary"> {{salary.validFrom}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="ValidTo">
+      <th mat-header-cell *matHeaderCellDef> ValidTo </th>
+      <td mat-cell *matCellDef="let salary"> {{salary.validTo}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="Actions">
+      <th mat-header-cell *matHeaderCellDef> Actions </th>
+          <td mat-cell *matCellDef="let salary">
+            <div class="action-buttons">
+                <button class="update-button" (click)="openDialog(salary)"> UPDATE </button>
+                <button class="delete-button" (click)="deleteSalary(salary.employeeId)"> DELETE </button>          
+                <button class="payslip-button" (click)="openPayslip(salary.employeeId)">PAYSLIP</button>
+            </div>
+          </td>      
+    </ng-container>
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  
+  <mat-paginator [pageSizeOptions]="[5, 10, 15]"  
+                  showFirstLastButtons   ></mat-paginator>                         
+                              
+</div>
+
+

@@ -1,0 +1,68 @@
+/* Titlu principal */
+.title-format {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 40px auto 30px auto;
+  width: 30%;
+  padding: 20px;
+  border-radius: 12px;
+  border-color: rgb(82, 151, 135);
+  background: linear-gradient(135deg, #d6f0f0, #a0c0c8); /* gri-turcoaz */
+  color: #100f0f;
+  box-shadow: 0 5px 15px rgba(7, 34, 34, 0.3);
+  font-family: Arial, sans-serif;
+}
+
+/* Container butoane */
+button.button-format {
+  display: block;
+  width: 220px;
+  margin: 15px auto;
+  padding: 12px 0;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  background-color: #339999; /* gri-turcoaz */
+  color: #fff;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  transition: all 0.25s ease;
+}
+
+button.button-format:hover {
+  background-color: #2a7f7f;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+}
+
+/* Textul butoanelor */
+button.button-format span {
+  display: inline-block;
+  width: 100%;
+  text-align: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .title-format {
+    width: 90%;
+    font-size: 24px;
+    padding: 15px;
+  }
+
+  button.button-format {
+    width: 180px;
+    font-size: 14px;
+    padding: 10px 0;
+  }
+}
+
+@media (max-width: 420px) {
+  button.button-format {
+    width: 150px;
+    font-size: 13px;
+    padding: 8px 0;
+  }
+}

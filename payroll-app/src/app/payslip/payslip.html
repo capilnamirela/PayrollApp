@@ -1,0 +1,30 @@
+<h1 class="title-format-payslip">Payslips</h1>
+
+<div class="mat-z8 card">
+
+  @for (payslip of payslips; track payslip.employeeId) {
+
+      <h2>Payslip for employeeId {{ payslip.EmployeeId }}</h2>
+
+      <p>Nume si prenume: {{payslip.FirstNameLastName }}</p>
+      <p>Zile lucratoare luna: {{ payslip.TotalWorkingDaysInMonth }}</p>
+      <p>Zile lucrate: {{ payslip.DaysWorked }}</p>
+      <p>Zile CO: {{ payslip.DaysLeavePaid }}</p>
+      <p>Zile CFS: {{ payslip.DaysLeaveUnpaid }}</p>
+      <p>Indemnizatie CO: {{ payslip.AmountLeaveDays }}</p>
+      <p>Salariu zile lucrate: {{ payslip.AmountWorkedDays }}</p>
+      <p>Alte drepturi: {{ payslip.OtherBenefits }}</p>
+      <p>Tichete masa: {{ payslip.MealVouchers }}</p>
+      <p>Venit brut: {{ payslip.GrossIncome }}</p>
+      <p>Contributie CAS: {{ payslip.CAS }}</p>
+      <p>Contributie CASS: {{ payslip.CASS }}</p>
+      <p>Persoane in intretinere: {{ payslip.NoOfMinorChildren }}</p>
+      <p>Deduceri: {{ payslip.TaxDeduction }}</p>
+      <p>Impozit: {{ payslip.Tax }}</p>
+      <p>Venit net: {{ payslip.NetIncome }}</p>
+
+  }
+
+</div>
+
+

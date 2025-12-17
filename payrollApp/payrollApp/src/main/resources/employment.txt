@@ -1,0 +1,11 @@
+1|12/05/2021|IT|Programator
+2|15/01/1999|IT|Programator
+3|15/06/2020|Salarizare|Contabil
+4|15/06/2020|Salarizare|Contabil
+5|15/06/2022|IT|Programator
+6|25/08/2021|IT|Programator
+7|15/06/2023|IT|Programator
+8|01/09/2020|Salarizare|Contabil
+9|15/07/2015|IT|Programator
+10|01/01/2020|IT|Programator
+11|15/06/2020|Salarizare|Contabil

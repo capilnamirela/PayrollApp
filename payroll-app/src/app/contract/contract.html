@@ -1,0 +1,52 @@
+<h1 class="title-format">Contract Data</h1>
+
+<div class="mat-z8 card">
+
+  <div>
+     <button class="button-format-home" [routerLink]="['/payrollApp']">🡸 Home</button>
+    <button class="button-format-add" (click)="openDialog()"> Add Contract  </button>
+  </div>
+
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+    <ng-container matColumnDef="EmployeeId">
+      <th mat-header-cell *matHeaderCellDef>EmployeeId </th>
+      <td mat-cell *matCellDef="let contract"> {{contract.employeeId}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="ContractType">
+      <th mat-header-cell *matHeaderCellDef> ContractType </th>
+      <td mat-cell *matCellDef="let contract"> {{contract.contractType}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="StartDate">
+      <th mat-header-cell *matHeaderCellDef> StartDate </th>
+      <td mat-cell *matCellDef="let contract"> {{contract.startDate}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="EndDate">
+      <th mat-header-cell *matHeaderCellDef> endDate </th>
+      <td mat-cell *matCellDef="let contract"> {{contract.endDate}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="Actions">
+      <th mat-header-cell *matHeaderCellDef> Actions </th>
+          <td mat-cell *matCellDef="let contract">
+            <div class="action-buttons">
+                <button class="update-button" (click)="openDialog(contract)"> UPDATE </button>
+                <button class="delete-button" (click)="deleteContract(contract.employeeId)"> DELETE </button>
+            </div>
+          </td>      
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  
+  <mat-paginator [pageSizeOptions]="[5, 10, 15]"  
+                  showFirstLastButtons   ></mat-paginator>                         
+                              
+</div>
+
+

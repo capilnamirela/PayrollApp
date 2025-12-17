@@ -1,0 +1,129 @@
+
+/* Dialog principal */
+.dialog-format {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 40px auto;
+  width: 380px;
+  max-width: 95%;
+  padding: 25px 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #d6f0f0, #a0c0c8); 
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+  font-family: Arial, sans-serif;
+  transition: all 0.3s ease;
+}
+
+/* Titlu centrat */
+.dialog-format h2 {
+  width: 100%;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #222;
+  text-shadow: 1px 1px 2px rgba(255,255,255,0.6);
+}
+
+/* Grup input-uri */
+.form-group {
+  width: 100%;
+  margin-bottom: 14px;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Label */
+.form-group label {
+  margin-bottom: 4px;
+  font-weight: bold;
+  font-size: 13px;
+  color: #333;
+}
+
+/* Input-uri cu animație focus (pulse) */
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #888;
+  font-size: 13px;
+  outline: none;
+  text-align: center;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.form-group input:focus {
+  border-color: #339999;
+  box-shadow: 0 0 8px rgba(51, 153, 153, 0.4);
+  transform: scale(1.02); /* pulse subtil */
+}
+
+/* Container butoane */
+.dialog-actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin-top: 20px;
+  flex-wrap: wrap;
+}
+
+/* Baza butoane */
+.dialog-actions button {
+  width: 90px;
+  padding: 8px 0;
+  font-size: 14px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  color: #ffffff;
+}
+
+/* Buton primar (Add/Update)  */
+.dialog-actions button[color="primary"] {
+  background-color: #339999; 
+  border: 1px solid #2a7f7f;
+}
+
+.dialog-actions button[color="primary"]:hover {
+  background-color: #2a7f7f;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  color: #fff;
+}
+
+/* Buton Cancel */
+.dialog-actions button:not([color="primary"]) {
+  background-color: #999;
+  border: 1px solid #777;
+}
+
+.dialog-actions button:not([color="primary"]):hover {
+  background-color: #777;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.3);
+  color: #fff;
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .dialog-format {
+    width: 90%;
+    padding: 20px 15px;
+  }
+
+  .form-group input {
+    font-size: 12px;
+    padding: 6px;
+  }
+
+  .dialog-actions button {
+    width: 70px;
+    font-size: 12px;
+    padding: 5px 0;
+  }
+}

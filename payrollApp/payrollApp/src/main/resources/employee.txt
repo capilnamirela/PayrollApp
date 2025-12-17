@@ -1,0 +1,12 @@
+1|Popescu|Marius|1870219419747|Bucuresti, Str. Panselelor nr. 5|1
+2|Vasile|Andreea|2880315491487|Bucuresti, Str. Freziei nr.25|2
+3|Mihai|Cristina|2940524051485|Bucuresti, Str. Lunga nr. 37|3
+4|Popa|Cristian|1950524051485|Bucuresti, Str. Lunga nr. 45|1
+5|Ionascu|Alexandra|2830524051485|Bucuresti, Str. Magnoliei nr. 38|0
+6|Andreescu|Maria|2870524051485|Bucuresti, Str. Sitei nr. 44|0
+7|Mihai|Ioan|1940524051485|Bucuresti, Str. Verde nr. 137|0
+8|Pavel|Dorina|2860524051485|Bucuresti, Str. Mica nr. 25|2
+9|Dumbraveanu|Andrei|1880524051485|Bucuresti, Str. Brasov nr. 225|0
+10|Cristescu|Adelina|2990524051485|Bucuresti, Str. Alexandriei nr. 148|0
+11|Mihalache|Arina|2930524051485|Bucuresti, Str. Lunga nr. 237|0
+12|AAAAA|BBBBB|1231231231231|Brasov|45

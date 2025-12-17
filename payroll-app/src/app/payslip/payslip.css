@@ -1,0 +1,79 @@
+/* Titlu principal */
+.title-format-payslip {
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  margin: 40px auto 30px auto;
+  width: 60%;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #d6f0f0, #8e9698); 
+  color: #222;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  font-family: Arial, sans-serif;
+}
+
+/* Card principal */
+.card {
+  margin: auto;
+  width: 60%;
+  max-width: 95%;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e9eded, #dfeaed);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+  font-family: Arial, sans-serif;
+
+  /* Layout două coloane */
+  column-count: 2;
+  column-gap: 40px;
+}
+
+/* Fiecare payslip */
+.card h2 {
+  margin-top: 25px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #357ABD; 
+  border-bottom: 1px solid #aaa;
+  padding-bottom: 5px;
+  break-inside: avoid; /* nu rupe titlul între coloane */
+}
+
+/* Paragrafe inside payslip */
+.card p {
+  margin: 6px 0;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #222;
+  break-inside: avoid; /* nu rupe paragraf între coloane */
+}
+
+/* Evidențiere Venit Net și taxe */
+.card p strong {
+  color: #339999; 
+  font-weight: bold;
+}
+
+/* Responsive pentru ecrane mici */
+@media (max-width: 768px) {
+  .card {
+    column-count: 1; /* o coloană pe mobil */
+    width: 90%;
+    padding: 15px;
+  }
+
+  .title-format-payslip {
+    width: 90%;
+    font-size: 24px;
+    padding: 15px;
+  }
+
+  .card h2 {
+    font-size: 18px;
+  }
+
+  .card p {
+    font-size: 13px;
+  }
+}

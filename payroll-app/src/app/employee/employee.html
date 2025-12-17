@@ -1,0 +1,61 @@
+<h1 class="title-format">Employee Personal Data</h1>
+
+<div class="mat-z8 card">
+
+  <div>
+    <button class="button-format-home" [routerLink]="['/payrollApp']">🡸 Home</button>
+    <button class="button-format-add" (click)="openDialog()"> Add Employee  </button>
+  </div>
+
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+    <ng-container matColumnDef="EmployeeId">
+      <th mat-header-cell *matHeaderCellDef>Employee Id </th>
+      <td mat-cell *matCellDef="let employee"> {{employee.employeeId}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="FirstName">
+      <th mat-header-cell *matHeaderCellDef> First Name </th>
+      <td mat-cell *matCellDef="let employee"> {{employee.firstName}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="LastName">
+      <th mat-header-cell *matHeaderCellDef> Last Name </th>
+      <td mat-cell *matCellDef="let employee"> {{employee.lastName}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="NationalId">
+      <th mat-header-cell *matHeaderCellDef> National Id </th>
+      <td mat-cell *matCellDef="let employee"> {{employee.nationalId}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="Address">
+        <th mat-header-cell *matHeaderCellDef> Address </th>
+        <td mat-cell *matCellDef="let employee"> {{employee.address}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="MinorChildren">
+        <th mat-header-cell *matHeaderCellDef> Minor Children </th>
+        <td mat-cell *matCellDef="let employee"> {{employee.minorChildren}} </td>
+    </ng-container>
+      
+    <ng-container matColumnDef="Actions">
+      <th mat-header-cell *matHeaderCellDef> Actions </th>
+          <td mat-cell *matCellDef="let employee">
+            <div class="action-buttons">
+                <button class="update-button" (click)="openDialog(employee)"> UPDATE </button>
+                <button class="delete-button" (click)="deleteEmployee(employee.employeeId)"> DELETE </button>
+            </div>
+          </td>      
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  
+  <mat-paginator [pageSizeOptions]="[5, 10, 15]"  
+                  showFirstLastButtons   ></mat-paginator>                         
+                              
+</div>
+

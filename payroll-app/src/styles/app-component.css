@@ -1,0 +1,149 @@
+/* Titlu principal */
+.title-format {
+  margin: 30px auto 20px auto;
+  width: 50%;
+  padding: 15px;
+  background: linear-gradient(135deg, #d6f0f0, #a0c0c8); 
+  border-radius: 10px;
+  border: 2px solid #357ABD;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.3);
+  text-align: center;
+  font-size: 22px;
+  font-weight: bold;
+  color: #222;
+  font-family: Arial, sans-serif;
+}
+
+/* Card container */
+.card {
+  margin: auto;
+  width: 60%;
+  max-width: 95%;
+  padding: 20px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #e2e3ec, #9ec3cc);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.25);
+}
+
+/* Button Add  */
+.button-format-add  {
+  display: block;
+  margin: 20px auto;
+  width: 120px;
+  padding: 8px 0;
+  background-color: #339999; 
+  border: 1px solid #2a7f7f;
+  border-radius: 6px;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  font-size: 14px;
+  font-weight: bold;
+  color: #fff;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.button-format-add:hover {
+  background-color: #2a7f7f;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 12px rgba(0,0,0,0.3);
+}
+
+/* Baze butoane Update/Delete */
+.update-button, .delete-button, .payslip-button {
+  width: 45%;
+  padding: 6px 0;
+  font-size: 13px;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+  transition: all 0.25s ease;
+  color: #fff;
+}
+
+/* Update button */
+.update-button {
+  background-color: #798492; 
+  border: 1px solid #1f3142;
+ }
+
+.update-button:hover {
+  background-color: #798492;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+/* Delete button */
+.delete-button {
+  background-color: #2a7f7f; 
+  border: 1px solid #1f5f5f;
+  color: #fff;
+}
+.delete-button:hover {
+  background-color: #1f5f5f;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+/* Payslip button */
+.payslip-button {
+  background-color: #2c223c; 
+  border: 1px solid #0f081d;
+  color: #fff;
+}
+.payslip-button:hover {
+  background-color: #6551a5;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+}
+
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px; 
+}
+
+/* Table styling */
+table.mat-elevation-z8 {
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+}
+
+/* Header table */
+th.mat-header-cell {
+  background-color: #339999; 
+  color: #fff;
+  font-weight: bold;
+  text-align: center;
+}
+
+/* Table cells */
+td.mat-cell {
+  text-align: center;
+  padding: 6px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .card {
+    width: 90%;
+    padding: 15px;
+  }
+
+  .button-format-add .button-format-home {
+    width: 140px;
+  }
+
+  .update-button, .delete-button {
+    width: 48%;
+    font-size: 12px;
+  }
+
+  .title-format {
+    width: 90%;
+    font-size: 18px;
+  }
+
+}

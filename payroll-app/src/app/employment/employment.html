@@ -1,0 +1,52 @@
+<h1 class="title-format">Employment Data</h1>
+
+<div class="mat-z8 card">
+
+  <div>
+    <button class="button-format-home" [routerLink]="['/payrollApp']">🡸 Home</button>
+    <button class="button-format-add" (click)="openDialog()"> Add Employment  </button>
+  </div>
+
+    <table mat-table [dataSource]="dataSource" class="mat-elevation-z8">
+
+    <ng-container matColumnDef="EmployeeId">
+      <th mat-header-cell *matHeaderCellDef>EmployeeId </th>
+      <td mat-cell *matCellDef="let employment"> {{employment.employeeId}} </td>
+    </ng-container>
+
+    <ng-container matColumnDef="HireDate">
+      <th mat-header-cell *matHeaderCellDef> HireDate </th>
+      <td mat-cell *matCellDef="let employment"> {{employment.hireDate}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="Department">
+      <th mat-header-cell *matHeaderCellDef> Department </th>
+      <td mat-cell *matCellDef="let employment"> {{employment.department}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="JobTitle">
+      <th mat-header-cell *matHeaderCellDef> JobTitle </th>
+      <td mat-cell *matCellDef="let employment"> {{employment.jobTitle}} </td>
+    </ng-container>
+  
+    <ng-container matColumnDef="Actions">
+      <th mat-header-cell *matHeaderCellDef> Actions </th>
+     <td mat-cell *matCellDef="let employment">
+  <div class="action-buttons">
+     <button class="update-button" (click)="openDialog(employment)"> UPDATE </button>
+     <button class="delete-button" (click)="deleteEmployment(employment.employeeId)"> DELETE </button>
+  </div>
+</td>
+      
+    </ng-container>
+
+    <tr mat-header-row *matHeaderRowDef="displayedColumns"></tr>
+    <tr mat-row *matRowDef="let row; columns: displayedColumns;"></tr>
+  </table>
+
+  
+  <mat-paginator [pageSizeOptions]="[5, 10, 15]"  
+                  showFirstLastButtons   ></mat-paginator>                         
+                              
+</div>
+
